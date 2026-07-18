@@ -1,0 +1,26 @@
+:root { --primary: #d63031; --secondary: #00b894; --bg: #fdfbfb; --text: #2d3436; }
+.dark-mode { --bg: #1e272e; --text: #dfe6e9; }
+
+body { background: var(--bg); color: var(--text); cursor: none; transition: 0.4s; }
+
+/* Custom Cursor */
+.cursor { position: fixed; pointer-events: none; font-size: 20px; z-index: 9999; }
+
+/* Progress Bar */
+.progress-bar { position: fixed; top: 0; left: 0; height: 5px; background: var(--primary); width: 0%; z-index: 1001; }
+
+/* Glass Card */
+.glass { 
+    background: rgba(255,255,255,0.1); 
+    backdrop-filter: blur(20px); 
+    border: 1px solid rgba(255,255,255,0.2); 
+    padding: 50px; 
+    border-radius: 30px; 
+}
+
+/* Envelope Animation */
+.envelope { width: 100px; height: 70px; background: #e17055; margin: auto; position: relative; cursor: pointer; }
+.envelope:hover { transform: scale(1.1); transition: 0.3s; }
+
+nav { display: flex; justify-content: space-between; padding: 20px 50px; align-items: center; }
+#theme-toggle { background: none; border: none; font-size: 20px; cursor: pointer; color: var(--text); }
